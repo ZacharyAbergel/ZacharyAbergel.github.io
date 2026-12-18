@@ -43,7 +43,3 @@ with one another.
 I also gained experience designing user interfaces,
 balancing game progression and implementing persistent
 game data.
-
-*The source code for this project is hosted in a private
-academic repository and is not publicly available. But 
-there is a public itch.io page for the game*

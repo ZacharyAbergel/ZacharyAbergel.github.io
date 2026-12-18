@@ -1,0 +1,54 @@
+---
+layout: default
+---
+
+{% assign project = site.data.projects
+    | where: "id", page.project_id
+    | first %}
+
+<section class="project-header">
+    <div class="container">
+
+        <a href="{{ '/' | relative_url }}#projects"
+           class="back-link">
+            ← Back to projects
+        </a>
+
+        <p class="project-type">{{ project.type }}</p>
+
+        <h1>{{ project.name }}</h1>
+
+        <p class="project-description">
+            {{ project.description }}
+        </p>
+
+        <div class="project-technologies">
+            {% for technology in project.technologies %}
+                <span>{{ technology }}</span>
+            {% endfor %}
+        </div>
+
+        {% if project.repository != "" %}
+            <div class="project-links">
+                <a href="{{ project.repository }}" class="button">
+                    View GitHub repository
+                </a>
+            </div>
+        {% endif %}
+
+    </div>
+</section>
+
+<section class="section">
+    <article class="container project-details">
+
+        {% if project.image != "" %}
+            <img class="project-banner"
+                 src="{{ project.image | relative_url }}"
+                 alt="{{ project.name }} screenshot">
+        {% endif %}
+
+        {{ content }}
+
+    </article>
+</section>

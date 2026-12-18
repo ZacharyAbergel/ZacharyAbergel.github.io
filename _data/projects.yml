@@ -1,0 +1,43 @@
+- id: ctrl-eat
+  name: Ctrl-Eat
+  type: Team project
+  description: >
+    A service-oriented application for managing ingredients,
+    recipes, meal plans and grocery lists.
+  technologies:
+    - C#
+    - ASP.NET Core
+    - EF Core
+    - Keycloak
+  image: ""
+  repository: ""
+  page: /projects/ctrl-eat.html
+
+- id: active-portfolio
+  name: Active Portfolio
+  type: Team project
+  description: >
+    A multiplatform application that allows students
+    to showcase their academic and professional experiences.
+  technologies:
+    - Kotlin
+    - Compose Multiplatform
+    - REST APIs
+  image: ""
+  repository: ""
+  page: /projects/active-portfolio.html
+
+- id: ai-factory
+  name: AI-Factory
+  type: Individual project
+  description: >
+    A technology-themed incremental game featuring
+    buildings, upgrades and progression systems.
+  technologies:
+    - JavaScript
+    - JSON
+    - HTML
+    - CSS
+  image: ""
+  repository: ""
+  page: /projects/ai-factory.html

@@ -42,3 +42,6 @@ developers.
 I also gained a better understanding of multiplatform
 development, API integration and maintaining consistent
 functionality across different platforms.
+
+*The source code for this project is hosted in a private
+academic repository and is not publicly available.*

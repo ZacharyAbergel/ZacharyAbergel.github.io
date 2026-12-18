@@ -9,8 +9,8 @@
     - ASP.NET Core
     - EF Core
     - Keycloak
-  image: ""
-  repository: ""
+  image: "/assets/images/ctrl-eat.png"
+  repository: "https://github.com/sarah-xq/ctrl-eat"
   page: /projects/ctrl-eat.html
 
 - id: active-portfolio
@@ -24,7 +24,7 @@
     - Compose Multiplatform
     - REST APIs
   image: ""
-  repository: ""
+  repository: "/assets/images/active-portfolio.png"
   page: /projects/active-portfolio.html
 
 - id: ai-factory
@@ -38,6 +38,6 @@
     - JSON
     - HTML
     - CSS
-  image: ""
+  image: "/assets/images/ai-factory.png"
   repository: ""
   page: /projects/ai-factory.html

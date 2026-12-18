@@ -23,8 +23,8 @@
     - Kotlin
     - Compose Multiplatform
     - REST APIs
-  image: ""
-  repository: "/assets/images/active-portfolio.png"
+  image: "/assets/images/active-portfolio.png"
+  repository: ""
   page: /projects/active-portfolio.html
 
 - id: ai-factory

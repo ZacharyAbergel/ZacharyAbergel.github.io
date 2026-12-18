@@ -78,6 +78,12 @@ title: Home
                                 Source code
                             </a>
                         {% endif %}
+                        {% if project.demo %}
+                            <a href="{{ project.demo }}"
+                                class="repository-link">
+                                Play game
+                            </a>
+                        {% endif %}
                     </div>
 
                 </div>

@@ -35,6 +35,13 @@ layout: default
                 </a>
             </div>
         {% endif %}
+        {% if project.demo %}
+            <div class="project-links">
+                <a href="{{ project.demo }}" class="button">
+                    Play on itch.io
+                </a>
+            </div>
+        {% endif %}
 
     </div>
 </section>

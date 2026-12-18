@@ -39,5 +39,6 @@
     - HTML
     - CSS
   image: "/assets/images/ai-factory.png"
-  repository: "https://rickk82.itch.io/ai-factory"
+  repository: ""
+  demo: "https://rickk82.itch.io/ai-factory"
   page: /projects/ai-factory.html

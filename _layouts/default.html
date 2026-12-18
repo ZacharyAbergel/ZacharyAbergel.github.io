@@ -6,6 +6,7 @@
 
     <title>{{ page.title }} | {{ site.title }}</title>
 
+    <script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
@@ -21,6 +22,13 @@
                 <a href="{{ '/' | relative_url }}#projects">Projects</a>
                 <a href="{{ '/' | relative_url }}#about">About</a>
                 <a href="{{ '/' | relative_url }}#contact">Contact</a>
+
+                <button id="theme-toggle"
+                        class="theme-toggle"
+                        type="button"
+                        hidden>
+                    ☾ Dark mode
+                </button>
             </div>
         </nav>
     </header>
